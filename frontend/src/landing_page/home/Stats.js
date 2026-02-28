@@ -2,9 +2,9 @@ import React from "react";
 
 function Stats() {
   return (
-    <div className="container ">
-      <div className="row p-5">
-        <div className="col-6 p-5">
+    <div className="container p-5 mt-4">
+      <div className="row">
+        <div className="col-6 mt-5">
           <h1 className="fs-2 mb-5">Trust with confidence</h1>
           <h2 className="fs-4">Customer-first always</h2>
           <p className="text-muted">
@@ -29,7 +29,7 @@ function Stats() {
           </p>
         </div>
         <div className="col-6 ">
-          <img src="media/images/ecosystem.png" style={{ width: "100%" }} />
+          <img src="media/images/ecosystem.png" style={{ width: "90%" }} />
           <div className="text-center">
             <a href="" className="mx-5" style={{ textDecoration: "none" }}>
               Explore our products{" "}

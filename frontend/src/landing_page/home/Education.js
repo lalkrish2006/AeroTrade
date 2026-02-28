@@ -2,7 +2,7 @@ import React from "react";
 
 function Education() {
   return (
-    <div className="container ">
+    <div className="container p-5 mt-4">
       <div className="row">
         <div className="col-6">
           <img src="media/images/education.svg" style={{ width: "70%" }} />

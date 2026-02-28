@@ -3,10 +3,14 @@ import React from "react";
 function Footer() {
   return (
     <footer style={{ backgroundColor: "rgb(250, 250, 250)" }}>
-      <div className="container border-top mt-5">
+      <div className="container border-top px-5 mt-5">
         <div className="row mt-5">
           <div className="col">
-            <img src="media/images/logo.svg" style={{ width: "50%" }} />
+            <img 
+              src="media/images/logo.svg" 
+              style={{ width: "50%" }} 
+              alt="Company Logo" 
+            />
             <p>
               &copy; 2010 - 2024, Not ZerodhaBroking Ltd. All rights reserved.
             </p>
@@ -14,49 +18,49 @@ function Footer() {
           <div className="col">
             <p>Company</p>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               About
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Products
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Pricing
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Referral programme
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Careers
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Zerodha.tech
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
@@ -64,7 +68,7 @@ function Footer() {
               Press & media
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
@@ -74,35 +78,35 @@ function Footer() {
           <div className="col">
             <p>Support</p>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Contact
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Support portal
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Z-Connect blog
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               List of charges
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
@@ -112,21 +116,21 @@ function Footer() {
           <div className="col">
             <p>Account</p>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Open an account
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
               Fund transfer
             </a>
             <a
-              href=""
+              href="/"
               className="text-muted mb-2 d-block"
               style={{ textDecoration: "none" }}
             >
@@ -181,31 +185,31 @@ function Footer() {
           </p>
         </div>
         <div className="d-flex justify-content-center gap-3 w-100 mb-2">
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             NSE
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             BSE
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             MCX
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             Terms & conditions
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             Policies & procedures
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             Privacy policy
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             Disclosure
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             For investor's attention
           </a>
-          <a href="" className="text-muted" style={{ textDecoration: "none" }}>
+          <a href="/" className="text-muted" style={{ textDecoration: "none" }}>
             Investor charter
           </a>
         </div>

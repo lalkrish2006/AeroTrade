@@ -15,3 +15,36 @@ code {
 .nav-link{
   margin-left: 40px;
 }
+
+a{
+  text-decoration: none;
+}
+
+#supportHero{
+  background-color: #397dd0;
+  color: white;
+  line-height: 40px;
+}
+
+#supportHero a{
+  color: white;
+  text-decoration: underline;
+}
+
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+
+#supportHero input{
+  padding: 20px 50px;
+  margin: 15px 0px;
+  width: 550px;
+  border-radius: 5px;
+  border: none;
+}
+
+#supportHero .row{
+  margin: 0 165px;
+}
