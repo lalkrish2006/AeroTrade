@@ -1,0 +1,2 @@
+mongodb+srv://aeroTrade:<db_password>@aerotradecluster.oivpflt.mongodb.net/?appName=AeroTradeCluster  
+aeroTrade2006
