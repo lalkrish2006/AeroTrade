@@ -3,6 +3,15 @@
 A full-stack Zerodha clone web application built with React, Node.js, Express, and MongoDB. The project features a unified single-port architecture serving both the landing page frontend and the trading dashboard application with robust authentication and user-specific portfolios.
 
 ---
+## 🌐 Live Application
+
+After deployment, the application is available at:
+
+**https://aerotrade1.onrender.com/**
+
+Open the URL in your browser to access the AeroTrade landing page. After successful authentication, users are redirected to the integrated trading dashboard.
+
+---
 
 ## 🚀 Key Features
 
