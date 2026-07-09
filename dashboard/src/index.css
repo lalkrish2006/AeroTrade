@@ -667,6 +667,7 @@ hr {
   color: rgb(177, 177, 177);
 }
 
+
 .list {
   list-style-type: none;
   padding-bottom: 12%;
@@ -769,7 +770,7 @@ hr {
   align-items: center;
   justify-content: space-between;
   bottom: 1px;
-  padding: 20px 20px 20px 0;
+  padding: 20px 20px 20px 0px;
   left: 0;
   border: 1px solid rgb(231, 231, 231);
   z-index: 5;

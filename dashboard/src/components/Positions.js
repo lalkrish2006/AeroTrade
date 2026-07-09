@@ -1,10 +1,20 @@
-import React from "react";
-import { positions } from "../data/data";
+import React ,{ useEffect , useState }  from "react";
+import axios from 'axios';
 
 const Positions = () => {
+
+  const [allPositions, setAllPositions] = useState([]);
+   
+    useEffect(()=>{
+      axios.get("http://localhost:3002/allPositions", { withCredentials: true }).then((res)=>{
+        console.log(res.data);
+        setAllPositions(res.data);
+      })
+    },[]);
+
   return (
     <>
-      <h3 className="title">Positions ({positions.length})</h3>
+      <h3 className="title">Positions ({allPositions.length})</h3>
 
       <div className="order-table">
         <table>
@@ -18,7 +28,7 @@ const Positions = () => {
             <th>Chg.</th>
           </tr>
 
-          {positions.map((stock,index)=>{
+          {allPositions.map((stock,index)=>{
                       const curValue = stock.price * stock.qty;
                       const isProfit = curValue - stock.avg * stock.qty >= 0.0;
                       const profClass = isProfit ? "profit" : "loss";
@@ -29,9 +39,9 @@ const Positions = () => {
                       <td>{stock.product}</td>
                       <td>{stock.name}</td>
                       <td>{stock.qty}</td>
-                      <td>{stock.avg.toFixed(2)}</td>
-                      <td>{stock.price.toFixed(2)}</td>
-                      <td className={profClass}>{(curValue - stock.avg*stock.qty).toFixed(2)}</td>
+                      <td>{(stock.price || 0).toFixed(2)}</td>
+                      <td>{(stock.price || 0).toFixed(2)}</td>
+                      <td className={profClass}>{((curValue - stock.avg*stock.qty)||0).toFixed(2)}</td>
                       <td className={dayClass}>{stock.day}</td>
                     </tr>
                       )
