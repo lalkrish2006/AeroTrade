@@ -12,7 +12,7 @@ const BuyActionWindow = ({ uid }) => {
   const context = useContext(GeneralContext);
 
   const handleBuyClick = () => {
-    axios.post("http://localhost:3002/newOrder", {
+    axios.post("/newOrder", {
       name: uid,
       qty: stockQuantity,
       price: stockPrice,

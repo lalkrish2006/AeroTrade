@@ -9,7 +9,7 @@ const Holdings = () => {
   const [allHoldings, setAllHoldings] = useState([]);
  
   useEffect(()=>{
-    axios.get("http://localhost:3002/allHoldings", { withCredentials: true }).then((res)=>{
+    axios.get("/allHoldings", { withCredentials: true }).then((res)=>{
       console.log(res.data);
       setAllHoldings(res.data);
     })

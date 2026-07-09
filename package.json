@@ -8,6 +8,11 @@
   }
 ,
   "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend && npm install --prefix dashboard",
+    "build:frontend": "npm run build --prefix frontend",
+    "build:dashboard": "npm run build --prefix dashboard",
+    "build": "npm run build:frontend && npm run build:dashboard",
+    "start": "node backend/index.js",
     "dev": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend start\" \"npm --prefix dashboard start\""
   }
 

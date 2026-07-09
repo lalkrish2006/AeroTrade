@@ -6,7 +6,7 @@ const Orders = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3002/allOrders", {
+      .get("/allOrders", {
         withCredentials: true,
       })
       .then((res) => {
